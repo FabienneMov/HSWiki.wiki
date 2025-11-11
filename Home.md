@@ -1,6 +1,7 @@
 Welcome to the Movora HubSpot Extensions Wiki!
 
-<a href="https://github.com/user-attachments/assets/38296f20-a621-4968-bf9f-5813831ccef7" target="_blank">Appointments [M] Image</a>
+
+[Appointments [M] Image ](https://github.com/user-attachments/assets/38296f20-a621-4968-bf9f-5813831ccef7)
 
 
 Following you find all the details about the "MovCards"

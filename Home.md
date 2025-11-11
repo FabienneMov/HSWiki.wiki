@@ -19,7 +19,10 @@ Following you find all the details about the "MovCards"
 | Course Evaluation [M] | p_courses | MovoraEduCourseEval.jsx | crm.record.tab | ⚪ |
 | [Movora Tickets](#movora-tickets) | tickets| MovoraTickets.jsx | crm.record.tab| 🟢 |
 | [Movora Universe](#movora-universe) | p_courses,contacts, companies, tickets, deals,appointments| MovoraUniverse.jsx | crm.record.sidebar | 🟢 |
+<!-- 
 | TITLE | OBJECTTYPE | .jsx | crm.record | STATUS|
+-->
+
 
 
  🟢 : Active

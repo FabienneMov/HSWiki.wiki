@@ -1,7 +1,7 @@
 Welcome to the Movora HubSpot Extensions Wiki!
 
 
-[GitHub Pages](https://github.com/user-attachments/assets/38296f20-a621-4968-bf9f-5813831ccef7)
+[Appointments [M] Image ](https://github.com/user-attachments/assets/38296f20-a621-4968-bf9f-5813831ccef7)
 
 Following you find all the details about the "MovCards"
 

@@ -2,7 +2,7 @@ Welcome to the Movora HubSpot Extensions Wiki!
 
 Following you find all the details about the "MovCards"
 
-| Titlee  | Object Types | Module File | Location | Status | Image |
+| Title  | Object Types | Module File | Location | Status | Image |
 | ------------- | ------------- | ------------ | ------------- | ------------- | ------------- |
 | Appointments [M] | Companies, Contacts| MovoraAppointments.jsx | crm.record.tab | 🟢 | <img width="289" height="223" alt="11-11-2025_10-51-28" src="https://github.com/user-attachments/assets/38296f20-a621-4968-bf9f-5813831ccef7" /> |
 | Movora Appointments| Appointments| MovoraAppointmentsGetCalendarInvites.jsx| crm.record.tab | 🟢 | Image |

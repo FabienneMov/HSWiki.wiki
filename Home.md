@@ -9,7 +9,7 @@ Following you find all the details about the "MovCards"
 | Title  | Object Types | Module File | Location | Status |
 | ------------- | ------------- | ------------ | ------------- | ------------- |
 | Appointments [M] | Companies, Contacts| MovoraAppointments.jsx | crm.record.tab | STATUS |
-| MovoraAppointmentsGetCalendarInvites | Appointments| MovoraAppointmentsGetCalendarInvites.jsx| crm.record.tab | STATUS |
+| Movora Appointments| Appointments| MovoraAppointmentsGetCalendarInvites.jsx| crm.record.tab | Active |
 | Movora Associations | p_courses, contacts, companies, tickets, deals, appointments| MovoraAssociations.jsx| crm.record.tab| STATUS|
 | Movora Associations. | p_courses, contacts, companies, tickets, deals, appointments | MovoraAssociationsSidebar.jsx| crm.record.sidebar| STATUS|
 | Movora Company | companies| MovoraCompany.jsx| crm.record.tab | STATUS|

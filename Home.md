@@ -10,8 +10,8 @@ Following you find all the details about the "MovCards"
 | ------------- | ------------- | ------------ | ------------- | ------------- |
 | Appointments [M] | Companies, Contacts| MovoraAppointments.jsx | crm.record.tab | Active |
 | Movora Appointments| Appointments| MovoraAppointmentsGetCalendarInvites.jsx| crm.record.tab | Active |
-| Movora Associations | p_courses, contacts, companies, tickets, deals, appointments| MovoraAssociations.jsx| crm.record.tab| STATUS|
-| Movora Associations. | p_courses, contacts, companies, tickets, deals, appointments | MovoraAssociationsSidebar.jsx| crm.record.sidebar| STATUS|
+| Movora Associations | p_courses, contacts, companies, tickets, deals, appointments| MovoraAssociations.jsx| crm.record.tab| Active |
+| Movora Associations. | p_courses, contacts, companies, tickets, deals, appointments | MovoraAssociationsSidebar.jsx| crm.record.sidebar| Active |
 | Movora Company | companies| MovoraCompany.jsx| crm.record.tab | STATUS|
 | Company Capabilities | companies | MovoraCompanyCapabilities.jsx | crm.record.tab | STATUS|
 | Movora Workshops| companies| MovoraCompanyWorkshops.jsx| crm.record.tab | STATUS|

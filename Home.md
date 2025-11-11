@@ -13,7 +13,6 @@ Following you find all the details about the "MovCards"
 | Movora Associations | p_courses, contacts, companies, tickets, deals, appointments| MovoraAssociations.jsx| crm.record.tab| Active |
 | Movora Associations. | p_courses, contacts, companies, tickets, deals, appointments | MovoraAssociationsSidebar.jsx| crm.record.sidebar| Active |
 | Movora Company | companies| MovoraCompany.jsx| crm.record.tab | Active |
-| Company Capabilities | companies | MovoraCompanyCapabilities.jsx | crm.record.tab | STATUS|
 | Movora Workshops| companies| MovoraCompanyWorkshops.jsx| crm.record.tab | Active|
 | Movora Contact | contacts| MovoraContact.jsx| crm.record.tab | Active |
 | Contacts/Students | p_courses | MovoraCourseAttendees.jsx| crm.record.sidebar | Active |
